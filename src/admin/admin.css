@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Preflight is disabled (it would restyle the landing page), so a few scoped resets live here. */
+.admin-root { font-family: 'Poppins', system-ui, sans-serif; color: #fff; min-height: 100vh; }
+.admin-root button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+.admin-root button:disabled { cursor: not-allowed; opacity: .55; }
+.admin-root input, .admin-root select, .admin-root textarea { font: inherit; color: inherit; margin: 0; }
+.admin-root select option { color: #1a0505; background: #fff; }
+.admin-root table { border-collapse: collapse; }
+.admin-root ul, .admin-root ol { margin: 0; padding: 0; list-style: none; }
+.admin-root h1, .admin-root h2, .admin-root h3, .admin-root h4 { font-weight: 600; }
+.admin-root input[type='date'] { color-scheme: dark; }
+@keyframes a1-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 216, 77, .55); } 50% { box-shadow: 0 0 0 6px rgba(255, 216, 77, 0); } }
+.a1-pulse { animation: a1-pulse 1.8s infinite; }
+@keyframes a1-spin { to { transform: rotate(360deg); } }
+.a1-spin { animation: a1-spin .8s linear infinite; }
